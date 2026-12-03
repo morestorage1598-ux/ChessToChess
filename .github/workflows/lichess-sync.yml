@@ -1,0 +1,50 @@
+
+name: Sync Lichess Games
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lichess-sync
+  cancel-in-progress: false
+
+jobs:
+  sync-games:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download Lichess games
+        run: |
+          mkdir -p games
+
+          curl --fail --silent --show-error \
+            --retry 3 --retry-delay 60 \
+            -H "Accept: application/x-chess-pgn" \
+            "https://lichess.org/api/games/user/cvishway?rated=true&perfType=blitz&clocks=true&evals=false&opening=true" \
+            -o games/download.tmp
+
+          test -s games/download.tmp
+          grep -q '^\[Event ' games/download.tmp
+          mv games/download.tmp games/cvishway.pgn
+
+      - name: Save games to GitHub
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add games/cvishway.pgn
+
+          if git diff --cached --quiet; then
+            echo "No new games."
+          else
+            git commit -m "Sync Lichess games"
+            git push
+          fi
