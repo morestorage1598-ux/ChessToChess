@@ -19,20 +19,41 @@ jobs:
 
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
 
       - name: Download Lichess games
+        shell: bash
         run: |
+          set -euo pipefail
           mkdir -p games
 
-          curl --fail --silent --show-error \
-            --retry 3 --retry-delay 60 \
-            -H "Accept: application/x-chess-pgn" \
-            "https://lichess.org/api/games/user/cvishway?rated=true&perfType=blitz&clocks=true&evals=false&opening=true" \
-            -o games/download.tmp
+          QUERY="rated=true&perfType=blitz&clocks=true&evals=false&opening=true"
+
+          download() {
+            curl --location \
+              --fail-with-body \
+              --silent --show-error \
+              --retry 2 \
+              --retry-delay 60 \
+              --user-agent "ChessToChess/1.0 (GitHub chess archive)" \
+              -H "Accept: application/x-chess-pgn" \
+              --write-out "\nHTTP status: %{http_code}\n" \
+              "$1" \
+              -o games/download.tmp
+          }
+
+          if ! download "https://lichess.org/api/games/user/cvishway?$QUERY"; then
+            echo "Primary API failed. Trying export endpoint."
+            sleep 60
+            download "https://lichess.org/games/export/cvishway?$QUERY"
+          fi
 
           test -s games/download.tmp
           grep -q '^\[Event ' games/download.tmp
+
+          echo "Games downloaded:"
+          grep -c '^\[Event ' games/download.tmp
+
           mv games/download.tmp games/cvishway.pgn
 
       - name: Save games to GitHub
