@@ -1,4 +1,27 @@
 [Event "rated blitz game"]
+[Site "https://lichess.org/game/zlEFEvBR"]
+[Date "2026.12.22"]
+[Round "-"]
+[White "P-Telles"]
+[Black "cvishway"]
+[Result "1-0"]
+[GameId "zlEFEvBR"]
+[UTCDate "2026.12.22"]
+[UTCTime "13:38:42"]
+[WhiteElo "1549"]
+[BlackElo "1534"]
+[WhiteRatingDiff "+6"]
+[BlackRatingDiff "-5"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[ECO "A06"]
+[Opening "Zukertort Opening: Reversed Mexican Defense"]
+[Termination "Normal"]
+
+1. Nc3 { [%clk 0:03:00] } 1... d5 { [%clk 0:03:00] } 2. Nf3 { [%clk 0:02:58] } 2... Nc6 { [%clk 0:02:59] } 3. e3 { [%clk 0:02:56] } 3... Bf5 { [%clk 0:02:58] } 4. d4 { [%clk 0:02:55] } 4... e6 { [%clk 0:02:58] } 5. Bb5 { [%clk 0:02:50] } 5... Nf6 { [%clk 0:02:56] } 6. O-O { [%clk 0:02:49] } 6... Bd6 { [%clk 0:02:54] } 7. Bd2 { [%clk 0:02:48] } 7... h5 { [%clk 0:02:51] } 8. Re1 { [%clk 0:02:46] } 8... Ng4 { [%clk 0:02:50] } 9. h3 { [%clk 0:02:43] } 9... Nh6 { [%clk 0:02:48] } 10. e4 { [%clk 0:02:37] } 10... dxe4 { [%clk 0:02:47] } 11. Nxe4 { [%clk 0:02:36] } 11... Bxe4 { [%clk 0:02:37] } 12. Rxe4 { [%clk 0:02:35] } 12... Qe7 { [%clk 0:02:31] } 13. d5 { [%clk 0:02:33] } 13... a6 { [%clk 0:02:28] } 14. dxe6 { [%clk 0:02:04] } 14... axb5 { [%clk 0:01:59] } 15. exf7+ { [%clk 0:02:02] } 1-0
+
+
+[Event "rated blitz game"]
 [Site "https://lichess.org/game/aqiVF8eQ"]
 [Date "2026.12.22"]
 [Round "-"]
