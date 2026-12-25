@@ -1,4 +1,27 @@
 [Event "rated blitz game"]
+[Site "https://lichess.org/game/M00tl6Te"]
+[Date "2026.12.25"]
+[Round "-"]
+[White "Mohamed_nazem55"]
+[Black "cvishway"]
+[Result "1-0"]
+[GameId "M00tl6Te"]
+[UTCDate "2026.12.25"]
+[UTCTime "00:22:48"]
+[WhiteElo "1576"]
+[BlackElo "1539"]
+[WhiteRatingDiff "+5"]
+[BlackRatingDiff "-5"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[ECO "D00"]
+[Opening "Queen's Pawn Game"]
+[Termination "Normal"]
+
+1. d4 { [%clk 0:03:00] } 1... d5 { [%clk 0:03:00] } 2. e3 { [%clk 0:02:59] } 2... Nc6 { [%clk 0:02:55] } 3. Nd2 { [%clk 0:02:55] } 3... Bf5 { [%clk 0:02:55] } 4. c4 { [%clk 0:02:54] } 4... dxc4 { [%clk 0:02:54] } 5. Bxc4 { [%clk 0:02:53] } 5... e6 { [%clk 0:02:53] } 6. Ngf3 { [%clk 0:02:52] } 6... Bb4 { [%clk 0:02:51] } 7. a3 { [%clk 0:02:50] } 7... Ba5 { [%clk 0:02:51] } 8. b4 { [%clk 0:02:49] } 8... Bb6 { [%clk 0:02:50] } 9. O-O { [%clk 0:02:41] } 9... Nf6 { [%clk 0:02:49] } 10. Re1 { [%clk 0:02:40] } 10... O-O { [%clk 0:02:47] } 11. e4 { [%clk 0:02:39] } 11... Bg6 { [%clk 0:02:43] } 12. e5 { [%clk 0:02:38] } 12... Nd5 { [%clk 0:02:41] } 13. Bb2 { [%clk 0:02:35] } 13... a6 { [%clk 0:02:30] } 14. Ne4 { [%clk 0:02:34] } 14... Nf4 { [%clk 0:02:24] } 15. Qd2 { [%clk 0:02:29] } 15... Nd5 { [%clk 0:02:17] } 16. Rad1 { [%clk 0:02:23] } 16... f5 { [%clk 0:02:11] } 17. Neg5 { [%clk 0:02:19] } 17... Qe7 { [%clk 0:02:07] } 18. Bxd5 { [%clk 0:02:14] } 18... exd5 { [%clk 0:02:05] } 19. Nh3 { [%clk 0:02:08] } 19... Rae8 { [%clk 0:02:00] } 20. Nf4 { [%clk 0:02:07] } 20... Kh8 { [%clk 0:01:50] } 21. Nxd5 { [%clk 0:02:06] } 21... Qd8 { [%clk 0:01:44] } 22. Nxb6 { [%clk 0:01:59] } 22... cxb6 { [%clk 0:01:43] } 23. Rc1 { [%clk 0:01:54] } 23... Qd5 { [%clk 0:01:40] } 24. Ng5 { [%clk 0:01:49] } 24... f4 { [%clk 0:01:35] } 25. f3 { [%clk 0:01:46] } 25... Rf5 { [%clk 0:01:32] } 26. Nh3 { [%clk 0:01:45] } 26... Rh5 { [%clk 0:01:24] } 27. Nxf4 { [%clk 0:01:42] } 27... Rf5 { [%clk 0:01:21] } 28. Nxd5 { [%clk 0:01:40] } 1-0
+
+
+[Event "rated blitz game"]
 [Site "https://lichess.org/game/kn0Gxldl"]
 [Date "2026.12.24"]
 [Round "-"]
