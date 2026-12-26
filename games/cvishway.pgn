@@ -1,4 +1,27 @@
 [Event "rated blitz game"]
+[Site "https://lichess.org/game/NmrHgYfG"]
+[Date "2026.12.26"]
+[Round "-"]
+[White "cvishway"]
+[Black "Tiago_chichiflix"]
+[Result "0-1"]
+[GameId "NmrHgYfG"]
+[UTCDate "2026.12.26"]
+[UTCTime "03:44:33"]
+[WhiteElo "1529"]
+[BlackElo "1524"]
+[WhiteRatingDiff "-6"]
+[BlackRatingDiff "+6"]
+[Variant "Standard"]
+[TimeControl "180+0"]
+[ECO "A45"]
+[Opening "Indian Defense: Accelerated London System"]
+[Termination "Normal"]
+
+1. d4 { [%clk 0:03:00] } 1... Nf6 { [%clk 0:03:00] } 2. Bf4 { [%clk 0:02:59] } 2... e6 { [%clk 0:03:00] } 3. e3 { [%clk 0:02:59] } 3... d5 { [%clk 0:03:00] } 4. Nf3 { [%clk 0:02:58] } 4... c5 { [%clk 0:03:00] } 5. c4 { [%clk 0:02:57] } 5... cxd4 { [%clk 0:02:59] } 6. exd4 { [%clk 0:02:56] } 6... dxc4 { [%clk 0:02:58] } 7. Bxc4 { [%clk 0:02:55] } 7... Nc6 { [%clk 0:02:58] } 8. O-O { [%clk 0:02:48] } 8... Bd6 { [%clk 0:02:56] } 9. d5 { [%clk 0:02:42] } 9... Bxf4 { [%clk 0:02:50] } 10. dxc6 { [%clk 0:02:38] } 10... Qxd1 { [%clk 0:02:50] } 11. Rxd1 { [%clk 0:02:36] } 11... bxc6 { [%clk 0:02:50] } 12. Nc3 { [%clk 0:02:33] } 12... O-O { [%clk 0:02:47] } 13. Rd4 { [%clk 0:02:30] } 13... Bc7 { [%clk 0:02:44] } 14. Rad1 { [%clk 0:02:26] } 14... Bb6 { [%clk 0:02:39] } 15. Rh4 { [%clk 0:02:22] } 15... Rd8 { [%clk 0:02:19] } 16. Rxd8+ { [%clk 0:02:16] } 16... Bxd8 { [%clk 0:02:17] } 17. Ne5 { [%clk 0:02:13] } 17... Nd5 { [%clk 0:02:16] } 18. Rd4 { [%clk 0:02:00] } 18... Bb6 { [%clk 0:02:10] } 19. Rh4 { [%clk 0:01:52] } 19... Nxc3 { [%clk 0:02:02] } 20. bxc3 { [%clk 0:01:50] } 20... Bd8 { [%clk 0:01:59] } 21. Rf4 { [%clk 0:01:45] } 21... Bf6 { [%clk 0:01:58] } 22. Nxc6 { [%clk 0:01:41] } 22... Bb7 { [%clk 0:01:56] } 23. Nb4 { [%clk 0:01:37] } 23... Rb8 { [%clk 0:01:54] } 24. Bb3 { [%clk 0:01:28] } 24... a5 { [%clk 0:01:53] } 25. Nc2 { [%clk 0:01:25] } 25... Bd5 { [%clk 0:01:51] } 26. Bxd5 { [%clk 0:01:23] } 26... Rb1+ { [%clk 0:01:51] } 0-1
+
+
+[Event "rated blitz game"]
 [Site "https://lichess.org/game/HvaROfjh"]
 [Date "2026.12.25"]
 [Round "-"]
